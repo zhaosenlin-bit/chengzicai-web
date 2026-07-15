@@ -1,0 +1,92 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>资源图库 · Universe Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=41">
+</head>
+<body class="page-secondary">
+  <div class="starfield"></div>
+
+  <nav class="nav nav-home nav-home-minimal">
+    <div class="brand brand-home">
+      <span class="brand-orb"></span>
+      <span class="brand-text">
+        <strong>宇宙探索者</strong>
+        <em>EXPLORER</em>
+      </span>
+    </div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="pages/explorer3d.html">3D 探索</a></li>
+      <li><a href="pages/explorer3d-game.html">宇宙迷宫</a></li>
+      <li><a href="planets.html">行星</a></li>
+      <li><a href="stories.html">故事</a></li>
+      <li><a href="sky.html">夜空</a></li>
+      <li><a href="gallery.html" class="active">资源</a></li>
+    </ul>
+    <a class="nav-launch" href="pages/explorer3d.html">启动 3D</a>
+  </nav>
+
+  <main class="page-shell">
+    <header class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-noise"></div>
+      <span class="hero-kicker page-kicker"><span></span>GALLERY · 资源图库</span>
+      <h1 class="page-title">NASA 主题<br/>原始图像集</h1>
+      <p class="page-lede">来自 science.nasa.gov 各主题页（行星、卫星、彗星、小行星、流星、奥尔特云、故事、观星指南）的高清原始图像。所有图像来自 NASA Image Library 与公共领域，仅用于本地科普学习。</p>
+      <div class="page-stats" id="gallery-quickstats"></div>
+    </header>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>BROWSE BY TOPIC</span>
+        <h2>按主题浏览</h2>
+        <p>点击下方按钮筛选不同主题的图像集合。</p>
+      </div>
+      <div class="gallery-tabs" id="gallery-tabs"></div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>ABOUT THE SOURCE</span>
+        <h2>关于图源</h2>
+        <p>所有图片来源于公开主题页，可在 NASA Image Library 找到完整原图。</p>
+      </div>
+      <div class="read-more-grid">
+        <a class="read-more-card" href="https://science.nasa.gov/solar-system/planets/">
+          <span>行星</span>
+          <p>NASA 太阳系主题行星子页：太阳、水星、金星、地球、月球、火星、木星、土星、天王星、海王星、冥王星。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="https://science.nasa.gov/solar-system/moons/">
+          <span>卫星</span>
+          <p>卫星专题：火星卫星、木卫系统、土卫系统、天卫与海卫的最新影像。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="https://science.nasa.gov/solar-system/asteroids/">
+          <span>小行星与彗星</span>
+          <p>贝努、坦普尔 2、3I/ATLAS 等小天体的探测与观测图像。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="https://science.nasa.gov/solar-system/oort-cloud/">
+          <span>奥尔特云</span>
+          <p>太阳系最外层结构 — 假想中的冰冻云团，目前尚未直接观测。</p>
+          <em>前往 →</em>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox"><button class="close" aria-label="关闭">×</button><img src="" alt=""></div>
+
+  <footer class="footer">
+    所有素材来源于 NASA 官方主题页（science.nasa.gov）、NASA Image Library 与维基百科公共领域，仅用于本地科普学习。内容归原作者所有。
+  </footer>
+
+  <script src="js/gallery.js?v=1" defer></script>
+</body>
+</html>

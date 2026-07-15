@@ -1,0 +1,10 @@
+node_modules/
+screenshots/
+server.log
+server.log.err
+shot.log
+*.bak
+*.legacy.*
+npm-debug.log*
+wrangler-login.out.txt
+wrangler-login.err.txt

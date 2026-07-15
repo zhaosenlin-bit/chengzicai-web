@@ -1,0 +1,19 @@
+{
+  "name": "universe-explorer",
+  "version": "1.0.0",
+  "description": "A local educational site about our Solar System, built from publicly available NASA Science and Wikipedia content.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/build-check.cjs",
+    "test": "node scripts/build-check.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.47.2"
+  }
+}

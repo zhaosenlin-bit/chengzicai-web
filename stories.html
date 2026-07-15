@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>探索故事 · Universe Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=41">
+</head>
+<body class="page-secondary">
+  <div class="starfield"></div>
+
+  <nav class="nav nav-home nav-home-minimal">
+    <div class="brand brand-home">
+      <span class="brand-orb"></span>
+      <span class="brand-text">
+        <strong>宇宙探索者</strong>
+        <em>EXPLORER</em>
+      </span>
+    </div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="pages/explorer3d.html">3D 探索</a></li>
+      <li><a href="pages/explorer3d-game.html">宇宙迷宫</a></li>
+      <li><a href="planets.html">行星</a></li>
+      <li><a href="stories.html" class="active">故事</a></li>
+      <li><a href="sky.html">夜空</a></li>
+      <li><a href="gallery.html">资源</a></li>
+    </ul>
+    <a class="nav-launch" href="pages/explorer3d.html">启动 3D</a>
+  </nav>
+
+  <main class="page-shell">
+    <header class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-noise"></div>
+      <span class="hero-kicker page-kicker"><span></span>STORIES · 探索故事</span>
+      <h1 class="page-title">NASA 太阳系<br/>探索故事</h1>
+      <p class="page-lede">从月球自主导航到韦伯望远镜拍下的 130 亿年前星系，从学生火星车挑战赛到 3I/ATLAS 星际访客。10 个值得点开的真实故事，按主题分类排好。</p>
+      <div class="page-stats" id="story-quickstats"></div>
+    </header>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>FEATURED STORIES</span>
+        <h2>10 个值得关注的故事</h2>
+        <p>由 NASA 太阳系主题页整理。点击查看对应原文与延伸阅读。</p>
+      </div>
+      <div class="story-list" id="story-list"></div>
+    </section>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>EXPLORER NOTES</span>
+        <h2>延伸阅读</h2>
+        <p>再走远一点，看探测器、望远镜和行星际任务的几个关键节点。</p>
+      </div>
+      <div class="read-more-grid">
+        <a class="read-more-card" href="sky.html">
+          <span>本月夜空</span>
+          <p>合相、流星雨、彗星近地点都在这里对照日期找。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="gallery.html">
+          <span>主题图库</span>
+          <p>故事里的所有原始图像都可以在资源图库里找到高清版。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="pages/explorer3d-game.html">
+          <span>3D 飞行</span>
+          <p>用飞行模拟器亲自飞过火星地表，体验第三人称宇宙飞行。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="https://science.nasa.gov/solar-system/">
+          <span>NASA 官方</span>
+          <p>所有故事都来自 NASA 太阳系主题页，可以直接查看原始内容。</p>
+          <em>前往 →</em>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    所有素材来源于 NASA 官方主题页（science.nasa.gov）、NASA Image Library 与维基百科公共领域，仅用于本地科普学习。内容归原作者所有。
+  </footer>
+
+  <script src="js/stories.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "Sun": {
+    "title": "Sun - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/1280px-The_Sun_in_white_light.jpg",
+    "desc": null
+  },
+  "Mercury_(planet)": {
+    "title": "Mercury (planet) - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg",
+    "desc": null
+  },
+  "Venus": {
+    "title": "Venus - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Venus_2_Approach_Image.jpg",
+    "desc": null
+  },
+  "Earth": {
+    "title": "Earth - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/1280px-Meteosat-12-fci-march-equinox-2025-noon.jpg",
+    "desc": null
+  },
+  "Moon": {
+    "title": "Moon - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/1280px-FullMoon2010.jpg",
+    "desc": null
+  },
+  "Mars": {
+    "title": "Mars - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1280px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+    "desc": null
+  },
+  "Jupiter": {
+    "title": "Jupiter - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/1280px-Jupiter_OPAL_2024.png",
+    "desc": null
+  },
+  "Saturn": {
+    "title": "Saturn - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/1280px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png",
+    "desc": null
+  },
+  "Uranus": {
+    "title": "Uranus - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Uranus_Voyager2_color_calibrated.png",
+    "desc": null
+  },
+  "Neptune": {
+    "title": "Neptune - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png",
+    "desc": null
+  },
+  "Pluto": {
+    "title": "Pluto - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/1280px-Pluto_in_True_Color_-_High-Res.png",
+    "desc": null
+  }
+}

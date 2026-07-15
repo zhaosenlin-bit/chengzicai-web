@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>行星总览 · Universe Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=41">
+</head>
+<body class="page-secondary">
+  <div class="starfield"></div>
+
+  <nav class="nav nav-home nav-home-minimal">
+    <div class="brand brand-home">
+      <span class="brand-orb"></span>
+      <span class="brand-text">
+        <strong>宇宙探索者</strong>
+        <em>EXPLORER</em>
+      </span>
+    </div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="pages/explorer3d.html">3D 探索</a></li>
+      <li><a href="pages/explorer3d-game.html">宇宙迷宫</a></li>
+      <li><a href="planets.html" class="active">行星</a></li>
+      <li><a href="stories.html">故事</a></li>
+      <li><a href="sky.html">夜空</a></li>
+      <li><a href="gallery.html">资源</a></li>
+    </ul>
+    <a class="nav-launch" href="pages/explorer3d.html">启动 3D</a>
+  </nav>
+
+  <main class="page-shell">
+    <header class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-noise"></div>
+      <span class="hero-kicker page-kicker"><span></span>PLANETS · 太阳系</span>
+      <h1 class="page-title">11 个天体<br/>一站看完</h1>
+      <p class="page-lede">从太阳到冥王星，按真实距离排开。把 NASA 官方太阳系主题页里的视觉与冷知识，重新编排成更适合沉浸浏览的中文入口。点击任意一颗星球都能进入它自己的详情页。</p>
+      <div class="page-stats" id="planet-quickstats"></div>
+    </header>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>PLANET EXHIBIT</span>
+        <h2>按顺序走近每一颗</h2>
+        <p>从最热的核心一路走到最远的矮行星。</p>
+      </div>
+      <div class="planet-grid" id="planet-grid"></div>
+    </section>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>READ MORE</span>
+        <h2>想再深入一些</h2>
+        <p>关于行星、矮行星与小天体，NASA 主题页整理出的几个延伸方向。</p>
+      </div>
+      <div class="read-more-grid">
+        <a class="read-more-card" href="stories.html">
+          <span>探索故事</span>
+          <p>深空里的探测器、登陆器与望远镜如何一次次带回新画面。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="sky.html">
+          <span>本月夜空</span>
+          <p>哪几天能看到流星雨、合相与彗星，最近的观测窗口一目了然。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="gallery.html">
+          <span>资源图库</span>
+          <p>来自 NASA 主题页的所有行星 / 卫星 / 彗星 / 小行星原始图像集合。</p>
+          <em>前往 →</em>
+        </a>
+        <a class="read-more-card" href="pages/explorer3d-game.html">
+          <span>3D 飞行体验</span>
+          <p>直接从地球轨道飞向火星，体验一段第三人称宇宙飞行。</p>
+          <em>前往 →</em>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    所有素材来源于 NASA 官方主题页（science.nasa.gov）、NASA Image Library 与维基百科公共领域，仅用于本地科普学习。内容归原作者所有。
+  </footer>
+
+  <script src="js/planets.js?v=1" defer></script>
+</body>
+</html>

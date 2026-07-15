@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>本月夜空 · Universe Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=41">
+</head>
+<body class="page-secondary">
+  <div class="starfield"></div>
+
+  <nav class="nav nav-home nav-home-minimal">
+    <div class="brand brand-home">
+      <span class="brand-orb"></span>
+      <span class="brand-text">
+        <strong>宇宙探索者</strong>
+        <em>EXPLORER</em>
+      </span>
+    </div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="pages/explorer3d.html">3D 探索</a></li>
+      <li><a href="pages/explorer3d-game.html">宇宙迷宫</a></li>
+      <li><a href="planets.html">行星</a></li>
+      <li><a href="stories.html">故事</a></li>
+      <li><a href="sky.html" class="active">夜空</a></li>
+      <li><a href="gallery.html">资源</a></li>
+    </ul>
+    <a class="nav-launch" href="pages/explorer3d.html">启动 3D</a>
+  </nav>
+
+  <main class="page-shell">
+    <header class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-noise"></div>
+      <span class="hero-kicker page-kicker"><span></span>SKY · 本月夜空</span>
+      <h1 class="page-title">本月夜空 ·<br/>2026 年 7 月</h1>
+      <p class="page-lede">NASA 「What’s Up」 7 月特辑整理。下方时间线按日期排序，每条标注关键看点、最佳观测时间和实用提示。天气允许的话，挑一两个晴天走到暗处抬头看一次。</p>
+      <div class="page-stats" id="sky-quickstats"></div>
+    </header>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>JULY TIMELINE</span>
+        <h2>7 月天象时间线</h2>
+        <p>按日期顺序：月相、合相、彗星近地点与流星雨窗口。</p>
+      </div>
+      <div class="sky-timeline" id="sky-timeline"></div>
+    </section>
+
+    <section class="visual-section">
+      <div class="section-head-minimal">
+        <span>HOW TO OBSERVE</span>
+        <h2>观测小贴士</h2>
+        <p>用得到、用得上的几个提示，不用买设备也能出门看星。</p>
+      </div>
+      <div class="read-more-grid">
+        <div class="read-more-card">
+          <span>找暗处</span>
+          <p>远离城市灯光的开阔地，眼睛需要 15–30 分钟完全适应黑暗。避开手机屏幕，提前设置好夜览滤镜。</p>
+        </div>
+        <div class="read-more-card">
+          <span>看方向</span>
+          <p>月相和行星合相出现在日落后或黎明前的低空；流星雨辐射点午夜之后升高；银河中心朝南方更显眼。</p>
+        </div>
+        <div class="read-more-card">
+          <span>用双眼</span>
+          <p>不一定要望远镜。先用肉眼看 15 分钟熟悉星图，再决定要不要双筒镜。彗星和星云在双筒镜里细节更明显。</p>
+        </div>
+        <div class="read-more-card">
+          <span>拍摄建议</span>
+          <p>手机 + 三脚架 + 长曝光 app 可拍银河。把 ISO 调到 800–1600，曝光 15–25 秒。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    所有素材来源于 NASA 官方主题页（science.nasa.gov）、NASA Image Library 与维基百科公共领域，仅用于本地科普学习。内容归原作者所有。
+  </footer>
+
+  <script src="js/sky.js?v=1" defer></script>
+</body>
+</html>

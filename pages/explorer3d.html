@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>3D 飞行器介绍 · 探索宇宙</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.css?v=32">
+  <link rel="stylesheet" href="../css/explorer3d-intro.css?v=8">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "../js/vendor/three/three.module.js",
+      "three/addons/controls/OrbitControls.js": "../js/vendor/three/OrbitControls.js"
+    }
+  }
+  </script>
+</head>
+<body class="page-3d-intro immersive-intro">
+  <div class="starfield"></div>
+
+  <main class="intro-screen">
+    <canvas id="intro-canvas" aria-label="3D 动画介绍"></canvas>
+    <div id="intro-loader" class="intro-loader">
+      <div class="loader-orb"></div>
+      <div class="loader-title">正在加载飞行器</div>
+      <div class="loader-sub">LOADING FEATURED MODEL</div>
+    </div>
+
+    <header class="intro-topbar intro-panel" data-panel="topbar">
+      <a class="intro-back" href="../index.html">← 返回主站</a>
+      <nav class="intro-links">
+        <a href="../index.html">首页</a>
+        <a href="explorer3d.html" class="active">3D 动画</a>
+        <a href="explorer3d-game.html">3D 游戏</a>
+        <a href="../stories.html">故事</a>
+        <a href="../gallery.html">资源</a>
+      </nav>
+      <button id="intro-toggle-ui" class="intro-toggle" type="button" aria-pressed="false" title="隐藏或显示介绍文字">
+        <span class="toggle-eye" aria-hidden="true"></span>
+        <span class="toggle-label">隐藏文字</span>
+      </button>
+    </header>
+
+    <section class="intro-minimal-copy intro-panel" data-panel="intro">
+      <span class="kicker">CINEMATIC INTRO</span>
+      <h1>3D 飞行器展演</h1>
+      <p>先看一段安静的 3D 展示，再进入互动场景继续探索。</p>
+    </section>
+
+    <div class="intro-focusbar intro-panel" data-panel="focus">
+      <div class="focus-chip">
+        <span>LIVE CAMERA</span>
+      </div>
+      <div class="focus-text">
+        <strong id="intro-focus-title">阿波罗登月舱</strong>
+        <span id="intro-focus-text">适合作为登月式开场，镜头先远后近，视觉节奏更稳。</span>
+      </div>
+      <a class="focus-action" href="explorer3d-game.html">进入 3D 游戏</a>
+    </div>
+
+    <div id="ships" class="intro-dock intro-panel" data-panel="dock" aria-label="飞行器列表">
+      <div class="intro-dock-header">
+        <span>飞行器档案</span>
+        <em id="intro-count">共 7 件</em>
+      </div>
+      <article class="feature-card active" data-model="apollo">
+        <span>01</span>
+        <h3>阿波罗登月舱</h3>
+        <em>Apollo LM</em>
+      </article>
+      <article class="feature-card" data-model="shuttle">
+        <span>02</span>
+        <h3>航天飞机</h3>
+        <em>Space Shuttle</em>
+      </article>
+      <article class="feature-card" data-model="jwst">
+        <span>03</span>
+        <h3>韦布望远镜</h3>
+        <em>JWST</em>
+      </article>
+      <article class="feature-card" data-model="voyager">
+        <span>04</span>
+        <h3>旅行者号</h3>
+        <em>Voyager</em>
+      </article>
+      <article class="feature-card" data-model="cassini">
+        <span>05</span>
+        <h3>卡西尼号</h3>
+        <em>Cassini</em>
+      </article>
+      <article class="feature-card" data-model="hubble">
+        <span>06</span>
+        <h3>哈勃望远镜</h3>
+        <em>Hubble</em>
+      </article>
+      <article class="feature-card" data-model="parker">
+        <span>07</span>
+        <h3>帕克太阳探针</h3>
+        <em>Parker Solar Probe</em>
+      </article>
+    </div>
+
+    <div class="intro-hint intro-panel" id="intro-hint" data-panel="hint">
+      <span class="hint-key">拖动</span>旋转
+      <span class="hint-sep">·</span>
+      <span class="hint-key">滚轮</span>缩放
+      <span class="hint-sep">·</span>
+      <span class="hint-key">右键</span>平移
+    </div>
+  </main>
+
+  <script type="module" src="../js/explorer3d-intro.js?v=3"></script>
+</body>
+</html>

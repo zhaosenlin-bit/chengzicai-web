@@ -1,0 +1,80 @@
+{
+  "heroImage": "https://assets.science.nasa.gov/content/dam/science/cds/general/images/2023/06/s/solar-system-illustration-16x9-1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+  "heroVideo": "https://www.youtube.com/embed/l5k8T8Nas1g",
+  "headlineZh": "太阳系探索",
+  "descriptionZh": "围绕太阳、行星、卫星、彗星和小天体，把 NASA 官方太阳系主页里的视觉与内容重新编排成更适合沉浸浏览的中文入口。",
+  "videoTitleZh": "Psyche 飞船火星掠过前夜",
+  "videoDescriptionZh": "官方主页里直接挂出的动态内容，适合作为首页的运动主屏，而不是被压缩成普通新闻卡片。",
+  "topics": [
+    {
+      "titleZh": "行星",
+      "href": "https://science.nasa.gov/solar-system/planets/",
+      "image": "https://science.nasa.gov/wp-content/uploads/2023/06/planets3x3-pluto-colormercury-axis-tilt-nolabels-1080p.00001-print.jpg?w=1024"
+    },
+    {
+      "titleZh": "卫星",
+      "href": "https://science.nasa.gov/solar-system/moons/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2017/04/STScI-01EVSG4P65KZZHCK1KJ9K32FEJ.png?w=1280&h=720&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "titleZh": "小行星、彗星与流星",
+      "href": "https://science.nasa.gov/asteroids-comets-meteors/",
+      "image": "https://science.nasa.gov/wp-content/uploads/2018/07/bennu-banner-1920x640-1.jpg?w=1536"
+    },
+    {
+      "titleZh": "奥尔特云",
+      "href": "https://science.nasa.gov/solar-system/oort-cloud/",
+      "image": "https://images-assets.nasa.gov/image/PIA23165/PIA23165~large.jpg?w=1920&h=1080&fit=clip&crop=faces%2Cfocalpoint"
+    }
+  ],
+  "highlights": [
+    {
+      "titleZh": "韦布继续追踪恒星死亡后的行星命运",
+      "metaZh": "NASA 焦点 · 约 6 分钟",
+      "href": "https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/07/STScI-01KV8SMVYFK67J7RPRW1HB0SKS.jpg?w=1024"
+    },
+    {
+      "titleZh": "TESS 用新的方式找到一整个行星系统",
+      "metaZh": "NASA 焦点 · 约 5 分钟",
+      "href": "https://science.nasa.gov/missions/tess/nasas-tess-mission-finds-planetary-system-in-new-way/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/Brown%20superjupiter%20D2%201.jpg?w=1024"
+    },
+    {
+      "titleZh": "本月星空：2026 年 7 月观测提示",
+      "metaZh": "Skywatching · 约 3 分钟",
+      "href": "https://science.nasa.gov/solar-system/whats-up-july-2026-skywatching-tips-from-nasa/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ciencia/ciencias-terrestres/2026/Milky%20Way_Bill%20Dunford.png?w=1024"
+    }
+  ],
+  "resources": [
+    {
+      "titleZh": "小行星与彗星资源包",
+      "href": "https://science.nasa.gov/solar-system/resources/resource-packages/asteroid-and-comet-resources/",
+      "image": "https://science.nasa.gov/wp-content/uploads/2024/10/bennu-comettempel1.png?w=1024"
+    },
+    {
+      "titleZh": "Lucy 任务资源",
+      "href": "https://science.nasa.gov/solar-system/resources/resource-packages/lucy-mission-resources/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/3275/Artists_concept_of_Lucy_spacecraft.jpeg?w=320&h=240&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "titleZh": "OSIRIS-REx 资源",
+      "href": "https://science.nasa.gov/solar-system/resources/resource-packages/osiris-rex-resources/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/06/osirisrextagprint2016_16x9.jpg?w=1600&h=900&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "titleZh": "海洋世界资源",
+      "href": "https://science.nasa.gov/solar-system/resources/resource-packages/ocean-worlds-resources/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26444/PIA26444.jpg?w=256&h=256&fit=clip&crop=faces%2Cfocalpoint"
+    }
+  ],
+  "gallery": [
+    "https://assets.science.nasa.gov/content/dam/science/cds/general/images/2023/06/s/solar-system-illustration-16x9-1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/06/m/main-milkyway-full-nasa-jpl-caltech.jpg?w=2400&h=2589&fit=clip&crop=faces%2Cfocalpoint",
+    "https://science.nasa.gov/wp-content/uploads/2023/06/planets3x3-pluto-colormercury-axis-tilt-nolabels-1080p.00001-print.jpg?w=1024",
+    "https://science.nasa.gov/wp-content/uploads/2018/07/bennu-banner-1920x640-1.jpg?w=1536",
+    "https://images-assets.nasa.gov/image/PIA23165/PIA23165~large.jpg?w=1920&h=1080&fit=clip&crop=faces%2Cfocalpoint",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ciencia/ciencias-terrestres/2026/Milky%20Way_Bill%20Dunford.png?w=1024"
+  ]
+}

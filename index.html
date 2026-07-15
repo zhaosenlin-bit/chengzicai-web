@@ -1,0 +1,155 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>探索宇宙 · Universe Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=45">
+</head>
+<body class="home-page">
+  <div class="starfield"></div>
+
+  <nav class="nav nav-home nav-home-minimal">
+    <div class="brand brand-home">
+      <span class="brand-orb"></span>
+      <span class="brand-text">
+        <strong>宇宙探索者</strong>
+        <em>EXPLORER</em>
+      </span>
+    </div>
+    <ul>
+      <li><a href="index.html" class="active">首页</a></li>
+      <li><a href="pages/explorer3d.html">3D 探索</a></li>
+      <li><a href="pages/explorer3d-game.html">3D 游戏</a></li>
+      <li><a href="planets.html">行星</a></li>
+      <li><a href="stories.html">故事</a></li>
+      <li><a href="sky.html">夜空</a></li>
+      <li><a href="gallery.html">资源</a></li>
+    </ul>
+    <a class="nav-launch" href="pages/explorer3d-game.html">启动任务</a>
+  </nav>
+
+  <main class="home-shell home-shell-minimal">
+    <header class="hero hero-home hero-home-minimal">
+      <div class="hero-backdrop">
+        <img id="hero-image" alt="太阳系主视觉">
+        <canvas id="ballpit-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-overlay hero-overlay-minimal"></div>
+
+      <div class="hero-noise"></div>
+      <div class="hero-glow hero-glow-top"></div>
+      <div class="hero-glow hero-glow-left"></div>
+      <div class="hero-glow hero-glow-bottom"></div>
+      <div class="hero-glow hero-glow-center"></div>
+
+      <div class="hero-center">
+        <span class="hero-kicker" id="hero-kicker">太阳系漫游</span>
+        <h1 class="hero-display">
+          <span>更安静地走近</span>
+          <span>太阳系</span>
+        </h1>
+        <p id="hero-copy" class="hero-summary">从太阳出发，穿过行星、卫星与彗星，在一条更清晰的浏览路径里慢慢看完整个太阳系。</p>
+        <div class="hero-actions hero-actions-minimal">
+          <a class="hero-btn hero-btn-primary" href="pages/explorer3d-game.html">进入任务</a>
+          <a class="hero-btn hero-btn-ghost" href="planets.html">浏览行星</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-stats" id="hero-stats">
+          <article class="stat-card">
+            <strong>8</strong>
+            <span>颗行星</span>
+          </article>
+          <article class="stat-card">
+            <strong>5</strong>
+            <span>类核心主题</span>
+          </article>
+          <article class="stat-card">
+            <strong>290+</strong>
+            <span>颗卫星</span>
+          </article>
+          <article class="stat-card">
+            <strong>1.3M+</strong>
+            <span>颗小行星</span>
+          </article>
+        </div>
+        <div class="hero-filmstrip" id="hero-filmstrip"></div>
+      </div>
+    </header>
+
+    <section class="visual-section planet-exhibit">
+      <div class="section-head-minimal">
+        <span>太阳系一站看完</span>
+        <h2>从太阳一路看到海王星</h2>
+        <p>点开每一颗星球，都能继续进入它自己的详情页。</p>
+      </div>
+      <div id="planet-showcase" class="planet-showcase"></div>
+    </section>
+
+    <section class="visual-section visual-atlas">
+      <div class="section-head-minimal">
+        <span>继续向外走</span>
+        <h2>卫星、小行星、彗星与更远处</h2>
+      </div>
+      <div id="topic-stage" class="topic-stage"></div>
+    </section>
+
+    <section class="visual-section motion-stage">
+      <a id="nasa-video-link" class="motion-player motion-player-card" target="_blank" rel="noreferrer">
+        <img id="nasa-video-poster" alt="精选视频海报">
+        <div class="motion-player-copy">
+          <span>精选动态</span>
+          <strong id="nasa-video-title-card">今日主屏</strong>
+        </div>
+      </a>
+      <div id="highlight-stack" class="highlight-stack"></div>
+    </section>
+
+    <section class="visual-section deep-space-stage">
+      <div class="section-head-minimal">
+        <span>穿过银河</span>
+        <h2>把视线放到更深的宇宙里</h2>
+      </div>
+      <div id="deep-space-grid" class="deep-space-grid"></div>
+    </section>
+
+    <section class="visual-section gallery-stage">
+      <div class="section-head-minimal">
+        <span>继续往下看</span>
+        <h2>一组可以慢慢滑过去的宇宙图像</h2>
+      </div>
+      <div class="gallery-rail">
+        <div id="image-ribbon-track" class="image-ribbon-track image-ribbon-track-home"></div>
+      </div>
+    </section>
+
+    <section class="visual-section story-stage">
+      <div class="section-head-minimal">
+        <span>边看边读</span>
+        <h2>那些值得点开的太空故事</h2>
+      </div>
+      <div id="story-corridor" class="story-corridor"></div>
+    </section>
+
+    <section class="visual-section resource-stage">
+      <div class="section-head-minimal">
+        <span>还想继续深入</span>
+        <h2>任务、资料与更多入口</h2>
+      </div>
+      <div id="resource-mosaic" class="resource-mosaic"></div>
+    </section>
+  </main>
+
+  <script src="js/home.js?v=5" defer></script>
+</body>
+</html>
+
+
+
+
+
