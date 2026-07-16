@@ -15,3 +15,6 @@ wrangler-login.err.txt
 .wrangler/
 deploy-*.log
 deploy-runner.ps1
+
+dist-cloudflare/
+

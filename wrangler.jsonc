@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "chengzicai-web",
+  "main": "workers/static-site.js",
+  "compatibility_date": "2026-07-15",
+  "assets": {
+    "directory": "./dist-cloudflare",
+    "binding": "ASSETS"
+  }
+}

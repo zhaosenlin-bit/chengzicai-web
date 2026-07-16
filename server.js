@@ -7,6 +7,7 @@ const net = require("net");
 const rootDir = __dirname;
 const preferredPort = Number(process.env.PORT || 8080);
 const maxPortAttempts = 20;
+const host = "127.0.0.1";
 
 const mimeTypes = {
   ".html": "text/html; charset=utf-8",
@@ -84,7 +85,7 @@ function canUsePort(port) {
       tester.close(() => resolve(true));
     });
 
-    tester.listen(port, "127.0.0.1");
+    tester.listen(port, host);
   });
 }
 
@@ -106,9 +107,9 @@ async function findAvailablePort(startPort) {
 async function start() {
   const port = await findAvailablePort(preferredPort);
 
-  server.listen(port, () => {
+  server.listen(port, host, () => {
     const suffix = port === preferredPort ? "" : ` (preferred ${preferredPort} was busy)`;
-    console.log(`Universe Explorer running at http://127.0.0.1:${port}${suffix}`);
+    console.log(`Universe Explorer running at http://${host}:${port}${suffix}`);
   });
 }
 

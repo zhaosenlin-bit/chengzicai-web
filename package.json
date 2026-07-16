@@ -7,6 +7,7 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build": "node scripts/build-check.cjs",
+    "build:cloudflare": "node scripts/build-check.cjs && node scripts/prepare-cloudflare.cjs",
     "test": "node scripts/build-check.cjs"
   },
   "keywords": [],
@@ -15,5 +16,8 @@
   "type": "commonjs",
   "dependencies": {
     "playwright": "^1.47.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.111.0"
   }
 }

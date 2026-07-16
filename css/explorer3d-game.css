@@ -1,6 +1,7 @@
 ﻿/* === 深空信标救援 · 透明贴边 HUD === */
 
 .page-3d-game {
+  font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
   --chip-bg: rgba(7, 12, 26, 0.42);
   --chip-bd: rgba(120, 180, 255, 0.22);
   --chip-fg: #e9f0ff;
@@ -94,7 +95,7 @@
   backdrop-filter: var(--chip-blur);
   -webkit-backdrop-filter: var(--chip-blur);
   color: var(--chip-fg);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.45;
   letter-spacing: .02em;
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
@@ -107,14 +108,14 @@
 .hud-top-left {
   top: 18px;
   left: 18px;
-  min-width: 220px;
+  min-width: 260px;
 }
 .hud-top-right {
   top: 18px;
   right: 18px;
-  min-width: 240px;
+  min-width: 280px;
   display: grid;
-  gap: 6px;
+  gap: 8px;
 }
 .hud-bottom-center {
   bottom: 22px;
@@ -122,8 +123,8 @@
   transform: translateX(-50%);
   display: flex;
   gap: 14px;
-  padding: 10px 16px;
-  font-size: 11px;
+  padding: 12px 18px;
+  font-size: 13px;
   opacity: 0.92;
   transition: opacity .6s ease;
 }
@@ -131,7 +132,7 @@
 
 .chip-eyebrow {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: var(--chip-accent);
@@ -139,35 +140,35 @@
 }
 .hud-top-left strong {
   display: block;
-  font-size: 16px;
+  font-size: 24px;
   font-weight: 600;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
 }
 .chip-meta {
   display: block;
   color: rgba(233, 240, 255, 0.7);
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .gauge-row {
   display: grid;
-  grid-template-columns: 44px 1fr auto;
+  grid-template-columns: 56px 1fr auto;
   align-items: center;
   gap: 10px;
 }
 .gauge-label {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: .16em;
   color: rgba(233, 240, 255, 0.7);
 }
 .gauge {
   position: relative;
-  height: 6px;
+  height: 8px;
   border-radius: 3px;
   background: rgba(255, 255, 255, 0.08);
   overflow: hidden;
 }
-.gauge.gauge-sm { height: 4px; }
+.gauge.gauge-sm { height: 6px; }
 .gauge-fill {
   height: 100%;
   border-radius: 3px;
@@ -178,20 +179,20 @@
 .gauge-beacon { background: linear-gradient(90deg, #9ce6ff, #a07cff); box-shadow: 0 0 8px rgba(160,124,255,.45); }
 .gauge-num {
   font-variant-numeric: tabular-nums;
-  font-size: 12px;
+  font-size: 18px;
   color: var(--chip-fg);
-  min-width: 36px;
+  min-width: 44px;
   text-align: right;
 }
 
 kbd {
   display: inline-block;
-  padding: 2px 6px;
+  padding: 3px 7px;
   border-radius: 5px;
   background: rgba(156, 230, 255, 0.12);
   border: 1px solid rgba(156, 230, 255, 0.32);
   font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
-  font-size: 10px;
+  font-size: 12px;
   margin: 0 2px;
   color: var(--chip-accent);
 }
@@ -221,7 +222,7 @@ kbd {
   box-shadow: 0 30px 60px rgba(0,0,0,0.45);
 }
 .overlay-stack .eyebrow {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .32em;
   text-transform: uppercase;
   color: var(--chip-accent);
@@ -229,14 +230,14 @@ kbd {
 }
 .overlay-stack h1 {
   margin: 0 0 12px;
-  font-size: 30px;
+  font-size: 40px;
   font-weight: 600;
   letter-spacing: .04em;
 }
 .overlay-stack .lede {
   color: rgba(233,240,255,0.78);
   margin: 0 0 22px;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.7;
 }
 .mission-list {
@@ -259,18 +260,18 @@ kbd {
 }
 .mission-list li span {
   font-variant-numeric: tabular-nums;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .14em;
   color: var(--chip-accent);
 }
-.mission-list li b { font-size: 13px; }
-.mission-list li em { font-size: 11px; color: rgba(233,240,255,0.62); font-style: normal; }
+.mission-list li b { font-size: 16px; }
+.mission-list li em { font-size: 13px; color: rgba(233,240,255,0.62); font-style: normal; }
 
 .primary-cta,
 .ghost-cta {
   display: inline-block;
   font: inherit;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: .04em;
   padding: 12px 26px;
   border-radius: 999px;
@@ -317,10 +318,15 @@ kbd {
 
 /* === 媒体：窄屏贴得更紧 === */
 @media (max-width: 720px) {
-  .hud-top-left, .hud-top-right { font-size: 11px; padding: 10px 12px; }
-  .hud-top-left strong { font-size: 14px; }
+  .hud-top-left, .hud-top-right { font-size: 12px; padding: 10px 12px; }
+  .hud-top-left { min-width: 220px; }
+  .hud-top-right { min-width: 236px; }
+  .hud-top-left strong { font-size: 18px; }
   .overlay-stack { margin: 16px; padding: 24px 20px; }
-  .overlay-stack h1 { font-size: 24px; }
-  .hud-bottom-center { font-size: 10px; gap: 8px; padding: 8px 12px; }
-  kbd { font-size: 9px; padding: 1px 4px; }
+  .overlay-stack h1 { font-size: 30px; }
+  .overlay-stack .lede { font-size: 14px; }
+  .gauge-label { font-size: 11px; }
+  .gauge-num { font-size: 15px; }
+  .hud-bottom-center { font-size: 12px; gap: 8px; padding: 8px 12px; }
+  kbd { font-size: 10px; padding: 1px 5px; }
 }

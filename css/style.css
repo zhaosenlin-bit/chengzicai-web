@@ -444,7 +444,7 @@ img { max-width: 100%; display: block; }
 .hero-display {
   margin: 20px auto 0;
   max-width: 1120px;
-  font-size: clamp(82px, 11.5vw, 182px);
+  font-size: clamp(104px, 13.5vw, 216px);
   line-height: 0.9;
   letter-spacing: -0.065em;
   font-weight: 800;
@@ -1392,7 +1392,7 @@ img { max-width: 100%; display: block; }
   }
 
   .hero-display {
-    font-size: clamp(48px, 14vw, 72px);
+    font-size: clamp(60px, 16vw, 92px);
   }
 
   .hero-home .hero-summary {
