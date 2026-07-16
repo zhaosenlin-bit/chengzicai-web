@@ -18,3 +18,4 @@ deploy-runner.ps1
 
 dist-cloudflare/
 
+server.err.log
