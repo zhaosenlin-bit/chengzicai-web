@@ -8,3 +8,10 @@ shot.log
 npm-debug.log*
 wrangler-login.out.txt
 wrangler-login.err.txt
+
+# Cloudflare wrangler temp
+.wrangler-home/
+.wrangler-tmp/
+.wrangler/
+deploy-*.log
+deploy-runner.ps1
